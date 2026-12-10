@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#070B14"
+    android:padding="18dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="تركيز Pro — قفل المشتتات"
+            android:textColor="#FFFFFF"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_hero"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/tvFocusStats"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="مذاكرة اليوم: 0 دقيقة"
+                android:textColor="#E0E7FF"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <Button android:id="@+id/btnPermOverlay" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:backgroundTint="#F59E0B" android:text="1. تفعيل الظهور فوق التطبيقات" android:textColor="#000000" />
+            <Button android:id="@+id/btnPermUsage" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:backgroundTint="#F59E0B" android:text="2. تفعيل مراقبة التطبيقات" android:textColor="#000000" />
+            <Button android:id="@+id/btnPermDnd" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:backgroundTint="#334155" android:text="3. تفعيل وضع عدم الإزعاج" android:textColor="#FFFFFF" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <EditText
+                android:id="@+id/etStudySubject"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="بتذاكر إيه دلوقتي؟ (مثلاً: CSAI)"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#94A3B8" />
+
+            <TextView
+                android:id="@+id/tvDurationLabel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="مدة قفل الموبايل: 45 دقيقة"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <SeekBar
+                android:id="@+id/seekDuration"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:max="180" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="horizontal">
+                <Button android:id="@+id/btnPreset25" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginEnd="4dp" android:backgroundTint="#1E293B" android:text="25د" android:textColor="#FFFFFF" />
+                <Button android:id="@+id/btnPreset45" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginEnd="4dp" android:backgroundTint="#1E293B" android:text="45د" android:textColor="#FFFFFF" />
+                <Button android:id="@+id/btnPreset60" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginEnd="4dp" android:backgroundTint="#1E293B" android:text="60د" android:textColor="#FFFFFF" />
+                <Button android:id="@+id/btnPreset90" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:backgroundTint="#1E293B" android:text="90د" android:textColor="#FFFFFF" />
+            </LinearLayout>
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/swStrictMode"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="الوضع الصارم (يرجعك لشاشة القفل لو خرجت)"
+                android:textColor="#E2E8F0" />
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/swDndMode"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="كتم الإشعارات تلقائياً (Do Not Disturb)"
+                android:textColor="#E2E8F0" />
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/swBrownNoise"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="تشغيل صوت تركيز هادئ (Brown Noise)"
+                android:textColor="#E2E8F0" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnStartFocus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:backgroundTint="#6366F1"
+            android:padding="16dp"
+            android:text="اقفل الموبايل وابدأ المذاكرة"
+            android:textColor="#FFFFFF"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+</ScrollView>
