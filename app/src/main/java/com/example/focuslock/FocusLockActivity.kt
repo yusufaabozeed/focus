@@ -91,9 +91,7 @@ class FocusLockActivity : AppCompatActivity() {
 
         AlertDialog.Builder(this)
             .setTitle("فتح طوارئ (الوضع الصارم)")
-            .setMessage("عشان تخرج بدري، اكتب الكود ده بدون نسخ:
-
-$code")
+            .setMessage("عشان تخرج بدري، اكتب الكود ده بدون نسخ:\n\n$code")
             .setView(input)
             .setPositiveButton("تأكيد") { _, _ ->
                 if (input.text.toString().trim().uppercase() == code) {
